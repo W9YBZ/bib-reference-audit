@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bib Reference Audit"
+  short_description: "Audit BibTeX entries using online metadata"
+  default_prompt: "Use $bib-reference-audit to validate references.bib entries against arXiv, DBLP, and Crossref."
